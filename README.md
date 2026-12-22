@@ -1,4 +1,12 @@
-# Population and life expectancy in Latin America
+# GDP per capita, population and life expectancy in Latin America
+
+## GDP per capita in 2022
+
+![Histogram of GDP per capita across 20 Latin American countries. The five intervals contain 1, 8, 4, 4 and 3 countries, respectively.](gdp-histogram.png)
+
+Download the [interactive histogram](gdp-histogram.html) and open it in a browser with internet access. Hover over a bar to see the countries in that interval.
+
+**Units and source.** The histogram counts each country once using the 2022 GDP per capita column from *Life expectancy vs. GDP per capita* (Maddison Project Database 2023 via Our World in Data). The axis says USD and the footer mentions population data. The underlying GDP values are in 2011 international dollars, adjusted for purchasing power. No conversion to current US dollars was performed.
 
 ## Population share in 2022
 
