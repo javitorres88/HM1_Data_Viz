@@ -1,5 +1,13 @@
 # GDP per capita, population and life expectancy in Latin America
 
+## GDP per capita and life expectancy in 2022
+
+![Square scatter plot showing a positive association between GDP per capita and life expectancy in 20 Latin American countries](gdp-life-scatter.png)
+
+Download the [interactive scatter plot](gdp-life-scatter.html) and open it in a browser with internet access. Hover over a point to see the country and both values.
+
+Each point represents one country. Life expectancy is measured at birth in years. The GDP axis is labeled USD, but the source values are in purchasing-power-adjusted 2011 international dollars.
+
 ## GDP per capita in 2022
 
 ![Histogram of GDP per capita across 20 Latin American countries. The five intervals contain 1, 8, 4, 4 and 3 countries, respectively.](gdp-histogram.png)
