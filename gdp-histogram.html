@@ -2166,8 +2166,8 @@ const bins=edges.slice(0,-1).map(lo=&gt;{
  const names=Object.keys(values).filter(k=&gt;values[k]&gt;=lo &amp;&amp; values[k]&lt;hi)
  return {lo,hi,mid:lo+2500,count:names.length,details:names.join(&quot;, &quot;)}
 })
-Plot.mount(host,{
- height:330,marginRight:24,marginBottom:56,
+const options=width=&gt;({
+ width,height:(width-60)*4/3+96,marginLeft:36,marginRight:24,marginTop:40,marginBottom:56,
  x:{ticks:edges,tickFormat:v=&gt;v?&quot;$&quot;+v/1000+&quot;k&quot;:&quot;$0&quot;,label:&quot;GDP per capita (USD)&quot;,labelAnchor:&quot;center&quot;},
  y:{label:&quot;Number of countries&quot;,domain:[0,10],ticks:[0,2,4,6,8,10],grid:true},
  marks:[
@@ -2175,6 +2175,15 @@ Plot.mount(host,{
  Plot.text(bins,{x:&quot;mid&quot;,y:&quot;count&quot;,text:&quot;count&quot;,dy:-12,fontWeight:600,fontSize:14}),
  Plot.ruleY([0])
  ]})
+let width=host.clientWidth
+const view=Plot.mount(host,options(width))
+new ResizeObserver(()=&gt;{
+ const next=host.clientWidth
+ if(next&gt;60 &amp;&amp; next!==width){
+  width=next
+  view.update(options(width))
+ }
+}).observe(host)
 &lt;/script&gt;
 
 
